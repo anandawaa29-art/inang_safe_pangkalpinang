@@ -1,0 +1,6 @@
+{
+  "name": "INANG SAFE Pangkalpinang",
+  "description": "Aplikasi web pelaporan dan informasi rumah perlindungan perempuan dan anak.",
+  "frontend": "React, TypeScript, Vite, Tailwind CSS",
+  "entry": "src/main.tsx"
+}
